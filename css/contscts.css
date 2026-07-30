@@ -1,0 +1,39 @@
+.material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+body {
+    background-color: #fbf8fb;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    outline: none;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+    box-shadow: 0 0 0 2px rgba(187, 0, 20, 0.15);
+}
+
+.contact-form button {
+    transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.contact-form button:hover {
+    filter: brightness(1.1);
+}
+
+.contact-form button:active {
+    transform: scale(0.98);
+}
+
+a {
+    transition: color 0.3s ease, opacity 0.3s ease;
+}
+
+footer a:hover {
+    color: #e0292a;
+}

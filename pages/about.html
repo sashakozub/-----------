@@ -1,0 +1,941 @@
+<!DOCTYPE html>
+<html class="light" lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>О компании «Трансполинк» | Грузоперевозки по России</title>
+<link rel="canonical" href="https://transpolink.ru/about/">
+
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../css/about.css">
+
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface-container-lowest": "#ffffff",
+                        "outline": "#75777e",
+                        "on-surface": "#1b1b1e",
+                        "on-secondary-container": "#fffbff",
+                        "on-surface-variant": "#44474d",
+                        "surface-container-low": "#f5f3f6",
+                        "outline-variant": "#c5c6ce",
+                        "secondary-container": "#e0292a",
+                        "surface-container": "#efedf0",
+                        "background": "#fbf8fb",
+                        "on-primary": "#ffffff",
+                        "secondary": "#bb0014",
+                        "primary": "#000000",
+                        "primary-container": "#091b37"
+                    },
+                    spacing: {
+                        "lg": "48px",
+                        "gutter": "24px",
+                        "container-max": "1280px",
+                        "xs": "4px",
+                        "sm": "12px",
+                        "base": "8px",
+                        "md": "24px",
+                        "xl": "80px"
+                    },
+                    fontFamily: {
+                        "display-lg": ["Montserrat"],
+                        "body-md": ["Inter"],
+                        "headline-lg": ["Montserrat"],
+                        "headline-md": ["Montserrat"],
+                        "label-md": ["Inter"]
+                    },
+                    fontSize: {
+                        "display-lg": ["48px", {"lineHeight": "56px", "fontWeight": "700"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "label-md": ["14px", {"lineHeight": "20px", "fontWeight": "600"}]
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Единая анимация всех карточек на странице */
+        .site-card {
+            position: relative;
+            transform: translateY(0);
+            transition:
+                transform 300ms ease,
+                box-shadow 300ms ease,
+                border-color 300ms ease;
+            will-change: transform;
+        }
+
+        @media (hover: hover) {
+            .site-card:hover {
+                transform: translateY(-6px);
+                border-color: rgba(187, 0, 20, 0.45);
+                box-shadow: 0 20px 40px rgba(27, 43, 72, 0.14);
+            }
+        }
+
+        .site-card:focus-visible {
+            outline: 3px solid rgba(187, 0, 20, 0.28);
+            outline-offset: 3px;
+            transform: translateY(-6px);
+            border-color: rgba(187, 0, 20, 0.45);
+            box-shadow: 0 20px 40px rgba(27, 43, 72, 0.14);
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .site-card {
+                transition: none;
+            }
+
+            .site-card:hover,
+            .site-card:focus-visible {
+                transform: none;
+            }
+        }
+    </style>
+
+</head>
+
+<body class="font-body-md text-on-surface bg-background overflow-x-hidden">
+
+<!-- Top Navigation Bar -->
+<nav class="bg-surface-container-lowest w-full top-0 sticky z-50 border-b border-outline-variant">
+    <div class="max-w-container-max mx-auto px-gutter py-sm flex justify-between items-center gap-md">
+
+        <!-- Логотип -->
+        <a href="../index.html" class="flex items-center shrink-0">
+            <img
+                src="../images/slogan_logo_registered_17.03.26.png"
+                alt="ТК Трансполинк"
+                class="h-10 w-auto"
+            >
+        </a>
+
+        <!-- Навигация -->
+        <div class="hidden md:flex gap-md items-center whitespace-nowrap">
+
+            <a
+                class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors duration-200"
+                href="../index.html"
+            >
+                Главная
+            </a>
+
+            <a
+                class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors duration-200"
+                href="./uslugi.html"
+            >
+                Услуги
+            </a>
+
+            <!-- Активная страница -->
+            <a
+                class="font-label-md text-label-md text-secondary border-b-2 border-secondary font-bold pb-1 hover:text-secondary transition-colors duration-200"
+                href="./about.html"
+                aria-current="page"
+            >
+                О компании
+            </a>
+
+            <a
+                class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors duration-200"
+                href="./blog.html"
+            >
+                Блог
+            </a>
+
+            <a
+                class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors duration-200"
+                href="./contacts.html"
+            >
+                Контакты
+            </a>
+
+        </div>
+
+        <!-- Телефон и иконки -->
+        <div class="flex items-center gap-md shrink-0">
+
+            <!-- Телефон -->
+            <div class="hidden xl:flex flex-col gap-xs text-[13px] text-on-surface-variant whitespace-nowrap text-right">
+                <a
+                    href="tel:+79034700222"
+                    class="hover:text-secondary transition-colors"
+                >
+                    Телефон: +7 (903) 470-02-22
+                </a>
+            </div>
+
+            <!-- Иконки -->
+            <div class="flex items-center gap-xs shrink-0">
+
+                <!-- Max -->
+                <a
+                    href="tel:+79094057404"
+                    class="h-10 w-10 shrink-0 flex items-center justify-center bg-surface-container border border-outline-variant text-primary hover:bg-secondary hover:text-white hover:border-secondary transition-all"
+                    aria-label="Позвонить по номеру Max"
+                    title="Позвонить: +7 (909) 405-74-04"
+                >
+                    <svg
+                        class="w-5 h-5"
+                        viewBox="0 0 24 24"
+                        fill="currentColor"
+                        aria-hidden="true"
+                    >
+                        <path
+                            fill-rule="evenodd"
+                            clip-rule="evenodd"
+                            d="M12.1 3C7.05 3 3.2 6.72 3.2 11.58c0 2.18.78 4.17 2.08 5.69l-.62 2.63c-.12.5.36.93.84.73l2.65-1.12c1.18.55 2.52.85 3.95.85 5.05 0 8.9-3.72 8.9-8.78C21 6.72 17.15 3 12.1 3Zm.02 4.7c-2.55 0-4.48 1.75-4.48 3.98 0 1.9 1.4 3.42 3.36 3.84l-1.18 1.17c-.34.34-.1.92.38.92h1.82c2.55 0 4.48-1.75 4.48-3.98 0-2.25-1.93-3.93-4.38-3.93Z"
+                        />
+                    </svg>
+                </a>
+
+                <!-- Telegram -->
+                <a
+                    href="https://t.me/transpolinkTG"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="h-10 w-10 shrink-0 flex items-center justify-center bg-surface-container border border-outline-variant text-primary hover:bg-secondary hover:text-white hover:border-secondary transition-all"
+                    aria-label="Написать в Telegram"
+                    title="Telegram: @transpolinkTG"
+                >
+                    <i class="fa-brands fa-telegram text-[18px]"></i>
+                </a>
+
+                <!-- WhatsApp -->
+                <a
+                    href="https://wa.me/79094057404"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="h-10 w-10 shrink-0 flex items-center justify-center bg-surface-container border border-outline-variant text-primary hover:bg-secondary hover:text-white hover:border-secondary transition-all"
+                    aria-label="Написать в WhatsApp"
+                    title="WhatsApp: +7 (909) 405-74-04"
+                >
+                    <i class="fa-brands fa-whatsapp text-[18px]"></i>
+                </a>
+
+            </div>
+        </div>
+
+    </div>
+</nav>
+
+<main>
+
+<!-- Первый экран страницы -->
+<section class="pt-xl pb-lg">
+    <div class="max-w-container-max mx-auto px-gutter">
+
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-lg items-center">
+
+            <!-- Текст -->
+            <div class="md:col-span-7">
+
+                <h1 class="font-display-lg text-[32px] md:text-[38px] lg:text-[42px] leading-[1.1] mb-md text-primary">
+                    Организация междугородних грузоперевозок по России
+                </h1>
+
+                <p class="font-body-md text-on-surface-variant text-[17px] leading-7 max-w-2xl border-l-4 border-secondary pl-md">
+                    Организуем доставку грузов от 200 кг для производителей, поставщиков
+                    и частных клиентов. Подбираем перевозчика и сопровождаем перевозку
+                    до выгрузки.
+                </p>
+
+            </div>
+
+            <!-- Изображение -->
+            <div class="md:col-span-5 h-[280px] md:h-[300px] bg-surface-container border border-outline-variant overflow-hidden">
+                <img
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxKiYpfflMp36Or3LxkQ3vY6M8Eya1DTzkKdqbagZwYqnjUkfACby3gw4CHTXMzr0Ex5C56KwjFoEWhoeSNuzzwh2h9iyVxfVnLgUukrDbpaQSa7U5Nn1jBlkyRfUXy1d7BYXdiKKc2Xf6--XUr9inAxlIC-XS-xp9SepyNdsKfkV4tnpxgAHxUjzYHYT5XMSBf9p1o_VO4jZ3mBFTaOOOYlwoeWULec6rexFqb-oPZo1sgDVaRnZm5MGAncZgJt8VEpFjX54rpus"
+                    alt="Организация междугородних грузоперевозок по России"
+                    class="w-full h-full object-cover grayscale-[20%] contrast-[110%]"
+                >
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- Информация о компании -->
+<section class="pt-md pb-xl">
+    <div class="max-w-container-max mx-auto px-gutter">
+
+        <div class="bg-surface-container-lowest border border-outline-variant p-md md:p-lg">
+
+            <h2 class="font-display-lg text-[28px] md:text-[32px] leading-[1.2] text-primary mb-md uppercase">
+                Чем занимается компания
+            </h2>
+
+            <div class="max-w-5xl space-y-md">
+
+                <p class="font-body-md text-on-surface-variant text-[17px] leading-8">
+                    «Трансполинк» — транспортно-экспедиционная компания,
+                    специализирующаяся на междугородних перевозках грузов по России.
+                </p>
+
+                <p class="font-body-md text-on-surface-variant text-[17px] leading-8">
+                    Мы выстраиваем логистику между регионами: от производителей и складов
+                    до клиентов и торговых точек.
+                </p>
+
+                <p class="font-body-md text-on-surface-variant text-[17px] leading-8">
+                    Работа строится через подбор перевозчика под конкретную задачу —
+                    с учетом маршрута, характеристик груза и требуемых сроков.
+                    Это позволяет не ограничиваться фиксированным транспортом
+                    и находить оптимальные решения для каждой перевозки.
+                </p>
+
+                <p class="font-body-md text-on-surface-variant text-[17px] leading-8">
+                    Мы не занимаемся внутригородской доставкой и фокусируемся
+                    на межрегиональной логистике.
+                </p>
+
+                <p class="font-body-md text-on-surface-variant text-[17px] leading-8">
+                    Работаем с различными категориями грузов: мебель, бытовая техника,
+                    оборудование, текстиль и другие товары в упаковке. Условия перевозки
+                    и формат (догруз или отдельный транспорт) подбираются индивидуально.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+<!-- Факты о компании -->
+<section class="pb-xl">
+    <div class="max-w-container-max mx-auto px-gutter">
+
+        <div class="mb-lg">
+            <h2 class="font-display-lg text-[28px] md:text-[32px] leading-[1.2] text-primary uppercase">
+                Факты о нас
+            </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-md items-stretch">
+
+            <!-- 1 год на рынке -->
+            <div class="site-card bg-primary text-white border border-primary p-md md:p-lg min-h-[320px] grid grid-rows-[56px_52px_auto] gap-sm">
+
+                <div class="text-[42px] md:text-[48px] font-bold font-display-lg leading-none flex items-start">
+                    1 год
+                </div>
+
+                <h3 class="font-headline-md text-[22px] leading-7 uppercase flex items-start">
+                    На рынке
+                </h3>
+
+                <p class="text-white/75 text-[17px] leading-7">
+                    Развиваем направление междугородних грузоперевозок по России.
+                </p>
+
+            </div>
+
+            <!-- Вес грузов -->
+            <div class="site-card bg-white border border-outline-variant p-md md:p-lg min-h-[320px] grid grid-rows-[56px_52px_auto] gap-sm">
+
+                <div class="text-[36px] md:text-[42px] font-bold font-display-lg text-primary leading-none flex items-start">
+                    200 кг - 20 т
+                </div>
+
+                <h3 class="font-headline-md text-[22px] leading-7 text-primary uppercase flex items-start">
+                    Вес груза
+                </h3>
+
+                <p class="text-on-surface-variant text-[17px] leading-7">
+                    Работаем с малым, средним и крупным объёмом поставок.
+                </p>
+
+            </div>
+
+            <!-- География -->
+            <div class="site-card bg-secondary text-white border border-secondary p-md md:p-lg min-h-[320px] grid grid-rows-[56px_52px_auto] gap-sm">
+
+                <div class="text-[36px] md:text-[42px] font-bold font-display-lg leading-none flex items-start">
+                    Вся Россия
+                </div>
+
+                <h3 class="font-headline-md text-[22px] leading-7 uppercase flex items-start">
+                    География работы
+                </h3>
+
+                <p class="text-white/80 text-[17px] leading-7">
+                    Связываем ключевые регионы: Москву, Поволжье, Юг, Урал и другие направления.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- Как мы работаем -->
+<section class="bg-surface-container-low py-xl">
+    <div class="max-w-container-max mx-auto px-gutter">
+
+        <div class="mb-lg">
+
+            <h2 class="font-display-lg text-[28px] md:text-[32px] leading-[1.2] text-primary uppercase mb-sm">
+                Как мы работаем
+            </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-md items-stretch">
+
+            <!-- Документы -->
+            <div class="site-card bg-white border border-outline-variant border-l-4 border-l-secondary p-md md:p-lg min-h-[280px] flex flex-col">
+
+                <div class="w-12 h-12 bg-secondary text-white flex items-center justify-center mb-md shrink-0">
+                    <i class="fa-solid fa-file-signature text-xl"></i>
+                </div>
+
+                <h3 class="font-headline-md text-[22px] leading-7 text-primary uppercase mb-sm md:min-h-[56px]">
+                    Документы без задержек
+                </h3>
+
+                <p class="text-on-surface-variant text-[17px] leading-7">
+                    Работаем по договору транспортной экспедиции. Закрывающие документы отправляем
+                    через ЭДО «Диадок» в день выполнения.
+                </p>
+
+            </div>
+
+            <!-- Транспорт -->
+            <div class="site-card bg-white border border-outline-variant border-l-4 border-l-secondary p-md md:p-lg min-h-[280px] flex flex-col">
+
+                <div class="w-12 h-12 bg-secondary text-white flex items-center justify-center mb-md shrink-0">
+                    <i class="fa-solid fa-truck-fast text-xl"></i>
+                </div>
+
+                <h3 class="font-headline-md text-[22px] leading-7 text-primary uppercase mb-sm md:min-h-[56px]">
+                    Подбор транспорта под задачу
+                </h3>
+
+                <p class="text-on-surface-variant text-[17px] leading-7">
+                    Определяем оптимальный формат перевозки: догруз для экономии или выделенный
+                    транспорт для срочных и объёмных поставок.
+                </p>
+
+            </div>
+
+            <!-- Контроль -->
+            <div class="site-card bg-white border border-outline-variant border-l-4 border-l-secondary p-md md:p-lg min-h-[280px] flex flex-col">
+
+                <div class="w-12 h-12 bg-secondary text-white flex items-center justify-center mb-md shrink-0">
+                    <i class="fa-solid fa-location-dot text-xl"></i>
+                </div>
+
+                <h3 class="font-headline-md text-[22px] leading-7 text-primary uppercase mb-sm md:min-h-[56px]">
+                    Контроль перевозки
+                </h3>
+
+                <p class="text-on-surface-variant text-[17px] leading-7">
+                    Сопровождаем груз на всех этапах и остаёмся на связи до момента доставки.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<section class="py-xl max-w-container-max mx-auto px-gutter">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-xl items-center">
+
+        <!-- Фото -->
+        <div>
+            <img
+                class="w-full aspect-[4/3] object-cover border border-outline-variant grayscale"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHnwT8rBjElXbM9Q2UU5KjP36Z_WGuG4Sgfv-TulUYhgtPwxTUzejVAVHlKubKe3NUcxi5MJGUTIhcuk7KmmkuzLJJfyMSXz4bnPPgep7lhEupkfJgDkSeQjjUzvhzB1yrFYVell1uAMICpPXodY3NofDACz9OpF2mjN-unfdZpVu9OhcgrVnPVoWlx1QyDxPif-QLLKcBiwQfLZ0HjgJqHHUeVP6rhX-2bVpK_FwgFYUaGddDqWew1S2w5DyqNEU1fCIehvpmZoU"
+                alt="Перевозка грузов">
+        </div>
+
+        <!-- Контент -->
+        <div>
+
+            <h2 class="font-headline-lg text-headline-lg text-primary uppercase mb-md">
+                С какими грузами мы работаем
+            </h2>
+
+            <p class="font-body-md text-body-md text-on-surface-variant leading-7 mb-lg">
+                Организуем перевозки по всей России для частных клиентов и бизнеса.
+                Подбираем транспорт и условия перевозки под особенности каждого груза.
+            </p>
+
+            <div class="space-y-md">
+
+                <!-- 1 -->
+                <div class="site-card flex items-start gap-md p-md border border-outline-variant rounded-lg">
+
+                    <div class="w-12 h-12 flex items-center justify-center rounded-md bg-secondary/10 flex-shrink-0">
+                        <span class="material-symbols-outlined text-secondary text-2xl">
+                            inventory_2
+                        </span>
+                    </div>
+
+                    <div>
+                        <h3 class="font-headline-md text-headline-md text-primary uppercase mb-xs">
+                            Упакованные грузы
+                        </h3>
+
+                        <p class="font-body-md text-body-md text-on-surface-variant leading-7">
+                            Перевозим товары в заводской упаковке, коробах и на паллетах
+                            без нарушения целостности.
+                        </p>
+                    </div>
+
+                </div>
+
+                <!-- 2 -->
+                <div class="site-card flex items-start gap-md p-md border border-outline-variant rounded-lg">
+
+                    <div class="w-12 h-12 flex items-center justify-center rounded-md bg-secondary/10 flex-shrink-0">
+<span class="material-symbols-outlined text-secondary text-2xl">
+    shield
+</span>
+                    </div>
+
+                    <div>
+                        <h3 class="font-headline-md text-headline-md text-primary uppercase mb-xs">
+                            Хрупкие и ценные грузы
+                        </h3>
+
+                        <p class="font-body-md text-body-md text-on-surface-variant leading-7">
+                            Мебель, бытовая техника, двери, стекло, декор и другие грузы,
+                            требующие бережной транспортировки.
+                        </p>
+                    </div>
+
+                </div>
+
+                <!-- 3 -->
+                <div class="site-card flex items-start gap-md p-md border border-outline-variant rounded-lg">
+
+                    <div class="w-12 h-12 flex items-center justify-center rounded-md bg-secondary/10 flex-shrink-0">
+                        <span class="material-symbols-outlined text-secondary text-2xl">
+                            local_shipping
+                        </span>
+                    </div>
+
+                    <div>
+                        <h3 class="font-headline-md text-headline-md text-primary uppercase mb-xs">
+                            Регулярные поставки
+                        </h3>
+
+                        <p class="font-body-md text-body-md text-on-surface-variant leading-7">
+                            Работаем с производителями, дистрибьюторами и компаниями,
+                            которым необходимы постоянные перевозки грузов по всей России.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<section class="py-xl bg-surface-container-low">
+    <div class="max-w-container-max mx-auto px-gutter">
+
+        <div class="max-w-3xl mb-xl">
+            <h2 class="font-headline-lg text-headline-lg text-primary uppercase mb-md">
+                Почему выбирают Трансполинк
+            </h2>
+
+            <p class="font-body-md text-body-md text-on-surface-variant leading-7">
+                Мы специализируемся на междугородних грузоперевозках и предлагаем
+                надежные логистические решения для бизнеса и частных клиентов.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+
+            <!-- 1 -->
+            <div class="site-card group flex items-start gap-md p-lg border border-outline-variant rounded-lg cursor-default">
+
+                <span class="material-symbols-outlined text-secondary text-3xl">
+                    local_shipping
+                </span>
+
+                <div>
+                    <h3 class="font-headline-md text-headline-md text-primary uppercase mb-xs">
+                        Междугородние перевозки
+                    </h3>
+
+                    <p class="font-body-md text-body-md text-on-surface-variant leading-7">
+                        Специализируемся исключительно на междугородних грузоперевозках по России.
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- 2 -->
+            <div class="site-card group flex items-start gap-md p-lg border border-outline-variant rounded-lg cursor-default">
+
+                <span class="material-symbols-outlined text-secondary text-3xl">
+                    inventory_2
+                </span>
+
+                <div>
+                    <h3 class="font-headline-md text-headline-md text-primary uppercase mb-xs">
+                        Грузы от 200 кг
+                    </h3>
+
+                    <p class="font-body-md text-body-md text-on-surface-variant leading-7">
+                        Работаем с грузами от 200 кг, концентрируясь на профессиональной логистике.
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- 3 -->
+            <div class="site-card group flex items-start gap-md p-lg border border-outline-variant rounded-lg cursor-default">
+
+                <span class="material-symbols-outlined text-secondary text-3xl">
+                    route
+                </span>
+
+                <div>
+                    <h3 class="font-headline-md text-headline-md text-primary uppercase mb-xs">
+                        Индивидуальный подбор транспорта
+                    </h3>
+
+                    <p class="font-body-md text-body-md text-on-surface-variant leading-7">
+                        Подбираем транспорт под характеристики груза, маршрут и сроки доставки.
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- 4 -->
+            <div class="site-card group flex items-start gap-md p-lg border border-outline-variant rounded-lg cursor-default">
+
+                <span class="material-symbols-outlined text-secondary text-3xl">
+                    description
+                </span>
+
+                <div>
+                    <h3 class="font-headline-md text-headline-md text-primary uppercase mb-xs">
+                        Электронный документооборот
+                    </h3>
+
+                    <p class="font-body-md text-body-md text-on-surface-variant leading-7">
+                        Работаем через Диадок - быстрое согласование и обмен документами.
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- 5 -->
+            <div class="site-card group flex items-start gap-md p-lg border border-outline-variant rounded-lg cursor-default">
+
+                <span class="material-symbols-outlined text-secondary text-3xl">
+                    payments
+                </span>
+
+                <div>
+                    <h3 class="font-headline-md text-headline-md text-primary uppercase mb-xs">
+                        Удобная оплата
+                    </h3>
+
+                    <p class="font-body-md text-body-md text-on-surface-variant leading-7">
+                        Различные способы оплаты для физических лиц.
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- 6 -->
+            <div class="site-card group flex items-start gap-md p-lg border border-outline-variant rounded-lg cursor-default">
+
+                <span class="material-symbols-outlined text-secondary text-3xl">
+                    verified_user
+                </span>
+
+                <div>
+                    <h3 class="font-headline-md text-headline-md text-primary uppercase mb-xs">
+                        Страхование грузов
+                    </h3>
+
+                    <p class="font-body-md text-body-md text-on-surface-variant leading-7">
+                        По запросу организуем страхование груза для дополнительной защиты при перевозке.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<section class="py-xl">
+    <div class="max-w-container-max mx-auto px-gutter">
+
+        <div class="max-w-3xl mb-xl">
+            <h2 class="font-headline-lg text-headline-lg text-primary uppercase mb-md">
+                Кому подойдут наши услуги
+            </h2>
+
+            <p class="font-body-md text-body-md text-on-surface-variant leading-7">
+                Работаем с бизнесом и частными клиентами, которым нужна понятная,
+                надежная и своевременная доставка грузов по всей России.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+
+            <!-- Производителям -->
+            <div class="site-card group flex items-start gap-md p-lg border border-outline-variant rounded-lg min-h-[220px]">
+
+                <span class="material-symbols-outlined text-secondary text-3xl flex-shrink-0">
+                    factory
+                </span>
+
+                <div class="flex-1">
+                    <h3 class="font-headline-md text-headline-md text-primary uppercase leading-6 min-h-[56px] flex items-end mb-sm">
+                        Производителям
+                    </h3>
+
+                    <p class="font-body-md text-body-md text-on-surface-variant leading-7">
+                        Организуем доставку продукции с производственных площадок
+                        в другие регионы - на склады, дилерам и торговым точкам.
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- Оптовым компаниям -->
+            <div class="site-card group flex items-start gap-md p-lg border border-outline-variant rounded-lg min-h-[220px]">
+
+                <span class="material-symbols-outlined text-secondary text-3xl flex-shrink-0">
+                    inventory
+                </span>
+
+                <div class="flex-1">
+                    <h3 class="font-headline-md text-headline-md text-primary uppercase leading-6 min-h-[56px] flex items-end mb-sm">
+                        Оптовым компаниям и дистрибьюторам
+                    </h3>
+
+                    <p class="font-body-md text-body-md text-on-surface-variant leading-7">
+                        Подходим для регулярных отгрузок по России и помогаем
+                        выстроить стабильную логистику между складами и клиентами.
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- Интернет-магазинам -->
+            <div class="site-card group flex items-start gap-md p-lg border border-outline-variant rounded-lg min-h-[220px]">
+
+                <span class="material-symbols-outlined text-secondary text-3xl flex-shrink-0">
+                    storefront
+                </span>
+
+                <div class="flex-1">
+                    <h3 class="font-headline-md text-headline-md text-primary uppercase leading-6 min-h-[56px] flex items-end mb-sm">
+                        Интернет-магазинам и продавцам маркетплейсов
+                    </h3>
+
+                    <p class="font-body-md text-body-md text-on-surface-variant leading-7">
+                        Доставляем партии товаров на склады и в распределительные
+                        центры в разных регионах России.
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- Розничным сетям -->
+            <div class="site-card group flex items-start gap-md p-lg border border-outline-variant rounded-lg min-h-[220px]">
+
+                <span class="material-symbols-outlined text-secondary text-3xl flex-shrink-0">
+                    store
+                </span>
+
+                <div class="flex-1">
+                    <h3 class="font-headline-md text-headline-md text-primary uppercase leading-6 min-h-[56px] flex items-end mb-sm">
+                        Розничным сетям и магазинам
+                    </h3>
+
+                    <p class="font-body-md text-body-md text-on-surface-variant leading-7">
+                        Перевозим товары между складами, магазинами и региональными
+                        точками продаж по всей России.
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- Частным клиентам -->
+            <div class="site-card group flex items-start gap-md p-lg border border-outline-variant rounded-lg min-h-[220px] md:col-span-2">
+
+                <span class="material-symbols-outlined text-secondary text-3xl flex-shrink-0">
+                    person
+                </span>
+
+                <div class="flex-1">
+                    <h3 class="font-headline-md text-headline-md text-primary uppercase leading-6 min-h-[56px] flex items-end mb-sm">
+                        Частным клиентам
+                    </h3>
+
+                    <p class="font-body-md text-body-md text-on-surface-variant leading-7">
+                        Выполняем междугородние перевозки мебели, бытовой техники
+                        и других грузов весом от 200 кг.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-primary">
+    <div class="max-w-container-max mx-auto px-gutter py-lg">
+
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-lg mb-lg">
+
+            <div>
+                <a href="./index.html" class="inline-flex items-center mb-sm">
+                    <span class="font-display-lg text-headline-md text-white uppercase tracking-tight">
+                        Трансполинк
+                    </span>
+                </a>
+
+                <p class="text-white/70 leading-6">
+                    Перевозка грузов по России.
+                </p>
+            </div>
+
+            <div>
+                <h3 class="font-label-md text-white uppercase mb-sm">Контакты</h3>
+
+                <div class="space-y-xs text-white/70">
+                    <a class="block hover:text-white transition-colors" href="tel:+79034700222">
+                        Телефон: +7 (903) 470-02-22
+                    </a>
+
+                    <a class="block hover:text-white transition-colors" href="mailto:logist@transpolink.ru">
+                        Email: logist@transpolink.ru
+                    </a>
+
+                    <div>
+                        <p>Пн–Пт: с 8:30 до 17:30</p>
+                        <p>Сб–Вс: отдыхаем и готовимся к новым рейсам</p>
+                    </div>
+
+                    <address class="not-italic leading-6">
+                        <span class="block">Адрес:</span>
+                        <span class="block">344029, Ростовская область,</span>
+                        <span class="block">г.о. город Ростов-на-Дону,</span>
+                        <span class="block">г. Ростов-на-Дону,</span>
+                        <span class="block">ул. Металлургическая, д 102/2,</span>
+                        <span class="block">стр.3, помещ. 2, офис. 412</span>
+                    </address>
+                </div>
+            </div>
+
+            <div>
+                <h3 class="font-label-md text-white uppercase mb-sm">Навигация</h3>
+
+                <div class="space-y-xs text-white/70">
+                    <a class="block hover:text-white transition-colors" href="../index.html">
+                        Главная
+                    </a>
+
+                    <a class="block hover:text-white transition-colors" href="./pages/uslugi.html">
+                        Услуги
+                    </a>
+
+                    <a class="block hover:text-white transition-colors" href="./blog.html">
+                        Блог
+                    </a>
+
+                    <a class="block hover:text-white transition-colors" href="./contacts.html">
+                        Контакты
+                    </a>
+                </div>
+            </div>
+
+            <div>
+                <h3 class="font-label-md text-white uppercase mb-sm">Правовая информация</h3>
+
+                <div class="space-y-xs text-white/70">
+
+                    <a class="block hover:text-white transition-colors" href="./privacy.html">
+                        Политика конфиденциальности
+                    </a>
+
+                    <a class="block hover:text-white transition-colors" href="./user-agreement.html">
+                        Пользовательское соглашение
+                    </a>
+
+                    <a class="block hover:text-white transition-colors" href="./personal-data-consent.html">
+                        Согласие на обработку персональных данных
+                    </a>
+
+                    <button
+                        type="button"
+                        id="openRequisitesModalFooter"
+                        class="block text-left hover:text-white transition-colors"
+                    >
+                        Реквизиты Компании
+                    </button>
+
+                    <a class="block hover:text-white transition-colors" href="https://egrul.nalog.ru/" target="_blank" rel="noopener noreferrer">
+                        ИНН: 6166132620
+                    </a>
+
+                    <a class="block hover:text-white transition-colors"
+                       href="https://mintrans.gov.ru/search?value=%D0%A0%D0%B5%D0%B5%D1%81%D1%82%D1%80+%D0%A2%D0%AD%D0%94&search_type=2&date=%5d"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Реестр ТЭД
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="pt-md border-t border-white/20 text-center">
+            <p class="font-body-md text-body-md text-white/70 mb-xs">
+                Онлайн-заявки на сайте принимаем круглосуточно – отправляйте форму в любое время!
+            </p>
+
+            <p class="font-body-md text-body-md text-white/60 mb-sm">
+                © 2026 г. ООО «Трансполинк». Все права защищены.
+            </p>
+
+            <a href="#top" class="inline-flex items-center justify-center text-white/70 hover:text-white transition-colors font-label-md uppercase tracking-wider">
+                ↑ Вернуться в начало
+            </a>
+        </div>
+
+    </div>
+</footer>
+
+<script src="../js/about.js"></script>
+</body>
+</html>

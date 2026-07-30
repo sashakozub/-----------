@@ -1,0 +1,38 @@
+.material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+body {
+    background-color: #fbf8fb;
+    color: #1b1c1c;
+}
+
+.blog-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.blog-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 40px rgba(27, 43, 72, 0.12);
+}
+
+.blog-filter-btn {
+    transition: 0.3s ease;
+}
+
+.blog-filter-btn.active {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+.blog-filter-btn:hover {
+    color: #bb0014;
+}
+
+input::placeholder {
+    color: #75777e;
+}
+
+footer a {
+    transition: color 0.3s ease;
+}

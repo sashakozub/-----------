@@ -1,0 +1,1033 @@
+<!DOCTYPE html>
+<html class="light" lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+    <title>Логистические услуги по перевозке грузов по России | Трансполинк</title>
+<link rel="canonical" href="https://transpolink.ru/services/">
+
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface-container-lowest": "#ffffff",
+                        "outline": "#75777e",
+                        "on-surface": "#1b1b1e",
+                        "on-surface-variant": "#44474d",
+                        "surface-container-low": "#f5f3f6",
+                        "outline-variant": "#c5c6ce",
+                        "secondary-container": "#e0292a",
+                        "surface-container": "#efedf0",
+                        "background": "#fbf8fb",
+                        "secondary": "#bb0014",
+                        "primary": "#000000",
+                        "on-background": "#1b1b1e",
+                        "on-secondary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "navy-shadow": "rgba(27, 43, 72, 0.08)"
+                    },
+                    spacing: {
+                        lg: "48px",
+                        gutter: "24px",
+                        "container-max": "1280px",
+                        xs: "4px",
+                        sm: "12px",
+                        base: "8px",
+                        md: "24px",
+                        xl: "80px"
+                    },
+                    fontFamily: {
+                        "display-lg": ["Montserrat"],
+                        "body-md": ["Inter"],
+                        "label-md": ["Inter"],
+                        "headline-md": ["Montserrat"]
+                    },
+                    fontSize: {
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "code-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}]
+                    }
+                }
+            }
+        }
+    </script>
+
+    <link rel="stylesheet" href="../css/uslugi.css">
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+>
+    <style>
+    .service-filter-btn {
+        padding: 16px 30px;
+        border: 1px solid #c5c6ce !important;
+        background-color: #ffffff !important;
+        color: #000000 !important;
+        font-family: "Inter", sans-serif;
+        font-size: 16px;
+        font-weight: 700;
+        line-height: 1.25;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        cursor: pointer;
+        transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .service-filter-btn:hover {
+        background-color: #ffffff !important;
+        border-color: #bb0014 !important;
+        color: #bb0014 !important;
+    }
+
+    .service-filter-btn.active,
+    .service-filter-btn.active:hover,
+    .service-filter-btn.active:focus {
+        background-color: #bb0014 !important;
+        border-color: #bb0014 !important;
+        color: #ffffff !important;
+    }
+
+
+    /* Единая анимация всех карточек на странице */
+    .site-card {
+        position: relative;
+        transform: translateY(0);
+        transition:
+            transform 300ms ease,
+            box-shadow 300ms ease,
+            border-color 300ms ease;
+        will-change: transform;
+    }
+
+    @media (hover: hover) {
+        .site-card:hover {
+            transform: translateY(-6px);
+            border-color: rgba(187, 0, 20, 0.45);
+            box-shadow: 0 20px 40px rgba(27, 43, 72, 0.14);
+        }
+    }
+
+    .site-card:focus-visible {
+        outline: 3px solid rgba(187, 0, 20, 0.28);
+        outline-offset: 3px;
+        transform: translateY(-6px);
+        border-color: rgba(187, 0, 20, 0.45);
+        box-shadow: 0 20px 40px rgba(27, 43, 72, 0.14);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .site-card {
+            transition: none;
+        }
+
+        .site-card:hover,
+        .site-card:focus-visible {
+            transform: none;
+        }
+    }
+</style>
+
+<script src="../js/uslugi.js" defer></script>
+</head>
+
+<body class="bg-background text-on-background font-body-md overflow-x-hidden">
+
+<!-- Top Navigation Bar -->
+<nav class="bg-surface-container-lowest w-full top-0 sticky z-50 border-b border-outline-variant">
+    <div class="max-w-container-max mx-auto px-gutter py-sm flex justify-between items-center gap-md">
+
+        <!-- Логотип -->
+        <a href="../index.html" class="flex items-center shrink-0">
+            <img
+                src="../images/slogan_logo_registered_17.03.26.png"
+                alt="ТК Трансполинк"
+                class="h-10 w-auto"
+            >
+        </a>
+
+        <!-- Навигация -->
+        <div class="hidden md:flex gap-md items-center whitespace-nowrap">
+
+            <!-- Главная больше не активная -->
+            <a
+                class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors duration-200"
+                href="../index.html"
+            >
+                Главная
+            </a>
+
+            <!-- Активная страница -->
+            <a
+                class="font-label-md text-label-md text-secondary border-b-2 border-secondary font-bold pb-1 hover:text-secondary transition-colors duration-200"
+                href="./uslugi.html"
+                aria-current="page"
+            >
+                Услуги
+            </a>
+
+            <a
+                class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors duration-200"
+                href="./about.html"
+            >
+                О компании
+            </a>
+
+            <a
+                class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors duration-200"
+                href="./blog.html"
+            >
+                Блог
+            </a>
+
+            <a
+                class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors duration-200"
+                href="./contacts.html"
+            >
+                Контакты
+            </a>
+        </div>
+
+        <!-- Телефон и иконки -->
+        <div class="flex items-center gap-md shrink-0">
+
+            <!-- Телефон -->
+            <div class="hidden xl:flex flex-col gap-xs text-[13px] text-on-surface-variant whitespace-nowrap text-right">
+                <a
+                    href="tel:+79034700222"
+                    class="hover:text-secondary transition-colors"
+                >
+                    Телефон: ++7 (903) 470-02-22
+                </a>
+            </div>
+
+            <!-- Иконки -->
+            <div class="flex items-center gap-xs shrink-0">
+
+                <!-- Max -->
+                <a
+                    href="tel:+79094057404"
+                    class="h-10 w-10 shrink-0 flex items-center justify-center bg-surface-container border border-outline-variant text-primary hover:bg-secondary hover:text-white hover:border-secondary transition-all"
+                    aria-label="Позвонить по номеру Max"
+                    title="Позвонить: +7 (909) 405-74-04"
+                >
+                    <svg
+                        class="w-5 h-5"
+                        viewBox="0 0 24 24"
+                        fill="currentColor"
+                        aria-hidden="true"
+                    >
+                        <path
+                            fill-rule="evenodd"
+                            clip-rule="evenodd"
+                            d="M12.1 3C7.05 3 3.2 6.72 3.2 11.58c0 2.18.78 4.17 2.08 5.69l-.62 2.63c-.12.5.36.93.84.73l2.65-1.12c1.18.55 2.52.85 3.95.85 5.05 0 8.9-3.72 8.9-8.78C21 6.72 17.15 3 12.1 3Zm.02 4.7c-2.55 0-4.48 1.75-4.48 3.98 0 1.9 1.4 3.42 3.36 3.84l-1.18 1.17c-.34.34-.1.92.38.92h1.82c2.55 0 4.48-1.75 4.48-3.98 0-2.25-1.93-3.93-4.38-3.93Z"
+                        />
+                    </svg>
+                </a>
+
+                <!-- Telegram -->
+                <a
+                    href="https://t.me/transpolinkTG"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="h-10 w-10 shrink-0 flex items-center justify-center bg-surface-container border border-outline-variant text-primary hover:bg-secondary hover:text-white hover:border-secondary transition-all"
+                    aria-label="Написать в Telegram"
+                    title="Telegram: @transpolinkTG"
+                >
+                    <i class="fa-brands fa-telegram text-[18px]"></i>
+                </a>
+
+                <!-- WhatsApp -->
+                <a
+                    href="https://wa.me/79094057404"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="h-10 w-10 shrink-0 flex items-center justify-center bg-surface-container border border-outline-variant text-primary hover:bg-secondary hover:text-white hover:border-secondary transition-all"
+                    aria-label="Написать в WhatsApp"
+                    title="WhatsApp: +7 (909) 405-74-04"
+                >
+                    <i class="fa-brands fa-whatsapp text-[18px]"></i>
+                </a>
+
+            </div>
+        </div>
+
+    </div>
+</nav>
+
+<main class="max-w-container-max mx-auto px-gutter py-xl">
+
+<section class="mb-xl">
+    <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+
+        <div class="md:col-span-7">
+
+            <h1 class="font-display-lg text-[32px] md:text-[38px] lg:text-[42px] leading-[1.1] mb-md text-primary">
+    <span class="block md:whitespace-nowrap">
+        Логистические услуги по
+    </span>
+    <span class="block md:whitespace-nowrap">
+        перевозке грузов по России
+    </span>
+</h1>
+
+            <p class="font-body-md text-on-surface-variant mb-lg max-w-2xl border-l-4 border-secondary pl-md">
+                Организуем междугородние грузоперевозки от 200 кг для бизнеса и частных клиентов.
+                Работаем с различными типами грузов: от мебели и техники до оборудования и
+                полиграфической продукции.
+            </p>
+
+        </div>
+
+        <div class="md:col-span-5 h-[300px] bg-surface-container border border-outline-variant overflow-hidden">
+            <img
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDth9O0pWmKMsFEPIr8BOdW86vzZ0bwXPXkp6bCyE3d8gW3kz4NDfQNFfN8Gm2HQxvyOcnNTiHTMjBfMmnf0OQ3OwWdmRjTV8udu99--T6fAQlZ9sIp-CfjAS_rtPy5JCPeaI0dkD1v4B5IHI6L98OIwcGdRLvrvbACThIvxCvv7h_FZoa5PnUnoOYNaJEWtXDhSbwte5jwODuJEBkD99d80Av-LfSd3DtEGmR6YdANqHsIN0bqZO7yE__-VJkOjvsHQMCjhp_EqF8"
+                alt="Логистические услуги по перевозке грузов по России"
+                class="w-full h-full object-cover grayscale-[20%] contrast-[110%]"
+            >
+        </div>
+
+    </div>
+</section>
+<!-- Основные категории грузов -->
+<section class="mb-xl">
+
+    <div class="mb-lg">
+        <h2 class="font-display-lg text-headline-lg text-primary uppercase tracking-tighter">
+            Основные категории грузов
+        </h2>
+    </div>
+
+    <!-- Фильтр -->
+    <div class="flex flex-wrap gap-sm mb-lg">
+
+        <button
+            type="button"
+            class="service-filter-btn active"
+            data-filter="all"
+        >
+            Все грузы
+        </button>
+
+        <button
+            type="button"
+            class="service-filter-btn"
+            data-filter="home"
+        >
+            Для дома
+        </button>
+
+        <button
+            type="button"
+            class="service-filter-btn"
+            data-filter="business"
+        >
+            Для бизнеса
+        </button>
+
+        <button
+            type="button"
+            class="service-filter-btn"
+            data-filter="events"
+        >
+            Для мероприятий
+        </button>
+
+    </div>
+
+    <!-- Карточки -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-md auto-rows-fr">
+
+        <!-- 1. Бытовая техника -->
+        <a
+            href="./bytovaya-tekhnika-i-elektronika.html"
+            class="service-card site-card bg-white border border-outline-variant flex flex-col h-full"
+            data-category="home"
+        >
+            <div class="h-56 overflow-hidden">
+                <img
+                    src="../images/бытовая техника.png"
+                    alt="Бытовая техника и электроника"
+                    class="w-full h-full object-cover"
+                >
+            </div>
+
+            <div class="p-md flex flex-col flex-1">
+                <h3 class="font-headline-md text-headline-md text-primary mb-sm uppercase min-h-[84px]">
+                    Бытовая техника и электроника
+                </h3>
+
+                <p class="text-on-surface-variant mt-auto min-h-[56px]">
+                    Холодильники, стиральные машины, телевизоры и техника в упаковке
+                </p>
+            </div>
+        </a>
+
+        <!-- 2. Мебель -->
+        <a
+            href="./perevozka-mebeli.html"
+            class="service-card site-card bg-white border border-outline-variant flex flex-col h-full"
+            data-category="home"
+        >
+            <div class="h-56 overflow-hidden">
+                <img
+                    src="../images/мебель.png"
+                    alt="Мебель"
+                    class="w-full h-full object-cover"
+                >
+            </div>
+
+            <div class="p-md flex flex-col flex-1">
+                <h3 class="font-headline-md text-headline-md text-primary mb-sm uppercase min-h-[84px]">
+                    Мебель
+                </h3>
+
+                <p class="text-on-surface-variant mt-auto min-h-[56px]">
+                    Мягкая, корпусная и офисная мебель, двери и комплектующие
+                </p>
+            </div>
+        </a>
+
+        <!-- 3. Строительные материалы -->
+        <a
+            href="./stroitelnye-materialy.html"
+            class="service-card site-card bg-white border border-outline-variant flex flex-col h-full"
+            data-category="business"
+        >
+            <div class="h-56 overflow-hidden">
+                <img
+                    src="../images/строй материалы.png"
+                    alt="Строительные материалы"
+                    class="w-full h-full object-cover"
+                >
+            </div>
+
+            <div class="p-md flex flex-col flex-1">
+                <h3 class="font-headline-md text-headline-md text-primary mb-sm uppercase min-h-[84px]">
+                    Строительные материалы
+                </h3>
+
+                <p class="text-on-surface-variant mt-auto min-h-[56px]">
+                    Плитка, смеси, газобетон, кабель и грузы на паллетах
+                </p>
+            </div>
+        </a>
+
+        <!-- 4. Запчасти и оборудование -->
+        <a
+            href="./promyshlennoe-oborudovanie.html"
+            class="service-card site-card bg-white border border-outline-variant flex flex-col h-full"
+            data-category="business"
+        >
+            <div class="h-56 overflow-hidden">
+                <img
+                    src="../images/запчасти.png"
+                    alt="Запчасти и оборудование"
+                    class="w-full h-full object-cover"
+                >
+            </div>
+
+            <div class="p-md flex flex-col flex-1">
+                <h3 class="font-headline-md text-headline-md text-primary mb-sm uppercase min-h-[84px]">
+                    Запчасти и оборудование
+                </h3>
+
+                <p class="text-on-surface-variant mt-auto min-h-[56px]">
+                    Автозапчасти, промышленное оборудование и комплектующие
+                </p>
+            </div>
+        </a>
+
+        <!-- 5. Полиграфия -->
+        <a
+            href="./perevozka-poligrafii.html"
+            class="service-card site-card bg-white border border-outline-variant flex flex-col h-full"
+            data-category="business"
+        >
+            <div class="h-56 overflow-hidden">
+                <img
+                    src="../images/бумажная продукция.png"
+                    alt="Полиграфия"
+                    class="w-full h-full object-cover"
+                >
+            </div>
+
+            <div class="p-md flex flex-col flex-1">
+                <h3 class="font-headline-md text-headline-md text-primary mb-sm uppercase min-h-[84px]">
+                    Полиграфия
+                </h3>
+
+                <p class="text-on-surface-variant mt-auto min-h-[56px]">
+                    Рулоны бумаги, картон, книги и печатная продукция
+                </p>
+            </div>
+        </a>
+
+        <!-- 6. Спецодежда -->
+        <a
+            href="./perevozka-spetsodezhdy-i-siz.html"
+            class="service-card site-card bg-white border border-outline-variant flex flex-col h-full"
+            data-category="business"
+        >
+            <div class="h-56 overflow-hidden">
+                <img
+                    src="../images/спец одежда.png"
+                    alt="Спецодежда"
+                    class="w-full h-full object-cover"
+                >
+            </div>
+
+            <div class="p-md flex flex-col flex-1">
+                <h3 class="font-headline-md text-headline-md text-primary mb-sm uppercase min-h-[84px]">
+                    Спецодежда
+                </h3>
+
+                <p class="text-on-surface-variant mt-auto min-h-[56px]">
+                    Рабочая одежда, обувь и текстиль в упаковке
+                </p>
+            </div>
+        </a>
+
+        <!-- 7. Сценическое оборудование -->
+        <a
+            href="./stsenicheskoe-oborudovanie.html"
+            class="service-card site-card bg-white border border-outline-variant flex flex-col h-full"
+            data-category="events"
+        >
+            <div class="h-56 overflow-hidden">
+                <img
+                    src="../images/сценическое оборудование.png"
+                    alt="Сценическое оборудование"
+                    class="w-full h-full object-cover"
+                >
+            </div>
+
+            <div class="p-md flex flex-col flex-1">
+                <h3 class="font-headline-md text-headline-md text-primary mb-sm uppercase min-h-[84px]">
+                    Сценическое оборудование
+                </h3>
+
+                <p class="text-on-surface-variant mt-auto min-h-[56px]">
+                    Свет, звук, конструкции, декорации и выставочное оборудование
+                </p>
+            </div>
+        </a>
+
+        <!-- 8. Товары для праздника -->
+        <a
+            href="./tovary-dlya-prazdnika-i-dekor.html"
+            class="service-card site-card bg-white border border-outline-variant flex flex-col h-full"
+            data-category="events"
+        >
+            <div class="h-56 overflow-hidden">
+                <img
+                    src="../images/декор.png"
+                    alt="Товары для праздника"
+                    class="w-full h-full object-cover"
+                >
+            </div>
+
+            <div class="p-md flex flex-col flex-1">
+                <h3 class="font-headline-md text-headline-md text-primary mb-sm uppercase min-h-[84px]">
+                    Товары для праздника
+                </h3>
+
+                <p class="text-on-surface-variant mt-auto min-h-[56px]">
+                    Искусственные цветы, праздничный декор и сезонные товары
+                </p>
+            </div>
+        </a>
+
+    </div>
+</section>
+
+    <section class="steps-section">
+    <h2 class="steps-title">
+        Как проходит перевозка
+    </h2>
+
+    <div class="steps-grid">
+
+        <div class="step-card site-card">
+            <span>01</span>
+
+            <h3>Заявка</h3>
+
+            <p>
+                Вы отправляете параметры груза.
+            </p>
+        </div>
+
+        <div class="step-card site-card">
+            <span>02</span>
+
+            <h3>Расчёт</h3>
+
+            <p>
+                Подбираем транспорт и рассчитываем стоимость.
+            </p>
+        </div>
+
+        <div class="step-card site-card">
+            <span>03</span>
+
+            <h3>Погрузка</h3>
+
+            <p>
+                Согласовываем дату и подачу машины.
+            </p>
+        </div>
+
+        <div class="step-card site-card">
+            <span>04</span>
+
+            <h3>Доставка</h3>
+
+            <p>
+                Привозим груз и закрываем документы.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+    <section class="faq-section">
+    <h2 class="faq-title">Частые вопросы</h2>
+
+    <div class="faq-item site-card">
+        <button class="faq-question" type="button">
+            Сколько стоит перевозка?
+        </button>
+
+        <div class="faq-answer">
+            <p>
+                Стоимость зависит от маршрута, веса, объема груза и дополнительных условий перевозки.
+                Точный расчет предоставляется по заявке.
+            </p>
+        </div>
+    </div>
+
+    <div class="faq-item site-card">
+        <button class="faq-question" type="button">
+            Можно ли застраховать груз?
+        </button>
+
+        <div class="faq-answer">
+            <p>
+                Да, страхование груза возможно по запросу на период перевозки.
+            </p>
+        </div>
+    </div>
+
+    <div class="faq-item site-card">
+        <button class="faq-question" type="button">
+            Можно ли отслеживать доставку?
+        </button>
+
+        <div class="faq-answer">
+            <p>
+                Онлайн-отслеживание не предоставляется.
+            </p>
+
+            <p>
+                Мы контролируем перевозку и предоставляем информацию о статусе груза по запросу.
+            </p>
+        </div>
+    </div>
+
+    <div class="faq-item site-card">
+        <button class="faq-question" type="button">
+            Можно ли перевозить животных или сопровождающих?
+        </button>
+
+        <div class="faq-answer">
+            <p>
+                Перевозка животных не осуществляется.
+            </p>
+
+            <p>
+                Сопровождение груза возможно в отдельных случаях по согласованию с водителем,
+                как правило, на короткие расстояния. Решение принимается с учетом условий
+                перевозки и требований безопасности.
+            </p>
+        </div>
+    </div>
+
+    <div class="faq-item site-card">
+        <button class="faq-question" type="button">
+            Как происходит прием груза?
+        </button>
+
+        <div class="faq-answer">
+            <p>
+                Груз принимается к перевозке по заявке с указанием характеристик.
+            </p>
+
+            <p>
+                При передаче проверяется внешний вид груза, целостность упаковки,
+                если она предусмотрена, а также соответствие заявленным параметрам.
+                Особенности груза фиксируются при приеме.
+            </p>
+        </div>
+    </div>
+
+    <div class="faq-item site-card">
+    <button class="faq-question" type="button">
+        Что делать при повреждении груза?
+    </button>
+
+    <div class="faq-answer">
+        <p>
+            При получении груза необходимо проверить его целостность.
+        </p>
+
+        <p>
+            В случае обнаружения повреждений (нарушения упаковки или самого груза)
+            факт должен быть зафиксирован в присутствии водителя с обязательным
+            составлением двустороннего акта. После оформления акта просим
+            незамедлительно связаться с нами для дальнейшего урегулирования.
+        </p>
+    </div>
+</div>
+
+    <div class="faq-item site-card">
+        <button class="faq-question" type="button">
+            Несете ли вы ответственность за груз?
+        </button>
+
+        <div class="faq-answer">
+            <p>
+                Ответственность определяется договором транспортной экспедиции
+                и действующим законодательством РФ.
+            </p>
+
+            <p>
+                Дополнительно может быть оформлено страхование груза.
+            </p>
+        </div>
+    </div>
+
+    <div class="faq-item site-card">
+        <button class="faq-question" type="button">
+            Можно ли перевозить груз без упаковки?
+        </button>
+
+        <div class="faq-answer">
+            <p>
+                Да, это возможно.
+            </p>
+
+            <p>
+                Отдельные категории грузов, например оборудование, перевозятся без упаковки.
+                Условия согласовываются заранее.
+            </p>
+        </div>
+    </div>
+
+    <div class="faq-item site-card">
+        <button class="faq-question" type="button">
+            Записываются ли телефонные разговоры?
+        </button>
+
+        <div class="faq-answer">
+            <p>
+                Да, телефонные переговоры могут фиксироваться для контроля качества
+                и разрешения спорных ситуаций.
+            </p>
+        </div>
+    </div>
+
+    <div class="faq-item site-card">
+        <button class="faq-question" type="button">
+            Работаете ли вы с частными лицами?
+        </button>
+
+        <div class="faq-answer">
+            <p>
+                Да, мы работаем с юридическими и физическими лицами.
+            </p>
+
+            <p>
+                Для физических лиц доступны различные способы оплаты, включая банковские
+                карты, а также сервисы «Долями» и «Т-Рассрочка».
+            </p>
+        </div>
+    </div>
+</section>
+    <section class="py-xl bg-surface-container border border-outline-variant">
+    <div class="px-md">
+
+        <div class="mb-lg">
+            <h2 class="font-display-lg text-headline-lg text-primary uppercase">
+                Сроки доставки
+            </h2>
+        </div>
+
+        <!-- Таблица сроков -->
+        <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+                <thead>
+                    <tr class="bg-primary text-white">
+                        <th class="p-md font-label-md text-label-md border border-outline">
+                            Расстояние
+                        </th>
+
+                        <th class="p-md font-label-md text-label-md border border-outline">
+                            Срок доставки
+                        </th>
+                    </tr>
+                </thead>
+
+                <tbody class="font-body-md bg-surface-container-lowest">
+                    <tr class="hover:bg-surface-container-low transition-colors">
+                        <td class="p-md border border-outline-variant font-bold">
+                            До 800 км
+                        </td>
+
+                        <td class="p-md border border-outline-variant">
+                            1–2 рабочих дня
+                        </td>
+                    </tr>
+
+                    <tr class="bg-surface-container-low hover:bg-surface-container transition-colors">
+                        <td class="p-md border border-outline-variant font-bold">
+                            800–1500 км
+                        </td>
+
+                        <td class="p-md border border-outline-variant">
+                            2–4 рабочих дня
+                        </td>
+                    </tr>
+
+                    <tr class="hover:bg-surface-container-low transition-colors">
+                        <td class="p-md border border-outline-variant font-bold">
+                            1500–3000 км
+                        </td>
+
+                        <td class="p-md border border-outline-variant">
+                            4–7 рабочих дней
+                        </td>
+                    </tr>
+
+                    <tr class="bg-surface-container-low hover:bg-surface-container transition-colors">
+                        <td class="p-md border border-outline-variant font-bold">
+                            Свыше 3000 км
+                        </td>
+
+                        <td class="p-md border border-outline-variant">
+                            7–14 рабочих дней
+                        </td>
+                    </tr>
+
+                    <tr class="hover:bg-surface-container-low transition-colors">
+                        <td class="p-md border border-outline-variant font-bold">
+                            Дальневосточное направление
+                        </td>
+
+                        <td class="p-md border border-outline-variant">
+                            12–20 рабочих дней
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Как формируется срок доставки -->
+        <div class="mt-lg pt-lg border-t border-outline-variant">
+
+            <p class="font-body-md text-on-surface-variant leading-7 mb-sm">
+                Срок перевозки зависит от нескольких факторов:
+            </p>
+
+            <ul class="list-disc pl-md space-y-xs font-body-md text-on-surface-variant leading-7">
+                <li>
+                    расстояние между точками загрузки и выгрузки;
+                </li>
+
+                <li>
+                    формат перевозки - догруз или отдельный транспорт;
+                </li>
+
+                <li>
+                    особенности маршрута и региона;
+                </li>
+
+                <li>
+                    характеристики груза и требования к перевозке.
+                </li>
+            </ul>
+        </div>
+
+        <!-- Комментарий -->
+        <div class="mt-lg pt-lg border-t border-outline-variant">
+
+            <p class="font-body-md text-on-surface-variant leading-7">
+                Сроки указаны ориентировочно. Точный срок рассчитывается при оформлении
+                заявки и согласовании перевозки.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+</main>
+
+<!-- Footer -->
+<footer class="bg-primary">
+    <div class="max-w-container-max mx-auto px-gutter py-lg">
+
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-lg mb-lg">
+
+            <div>
+                <a href="./index.html" class="inline-flex items-center mb-sm">
+                    <span class="font-display-lg text-headline-md text-white uppercase tracking-tight">
+                        Трансполинк
+                    </span>
+                </a>
+
+                <p class="text-white/70 leading-6">
+                    Перевозка грузов по России.
+                </p>
+            </div>
+
+            <div>
+                <h3 class="font-label-md text-white uppercase mb-sm">Контакты</h3>
+
+                <div class="space-y-xs text-white/70">
+                    <a class="block hover:text-white transition-colors" href="tel:+79034700222">
+                        Телефон: +7 (903) 470-02-22
+                    </a>
+
+                    <a class="block hover:text-white transition-colors" href="mailto:logist@transpolink.ru">
+                        Email: logist@transpolink.ru
+                    </a>
+
+                    <div>
+                        <p>Пн–Пт: с 8:30 до 17:30</p>
+                        <p>Сб–Вс: отдыхаем и готовимся к новым рейсам</p>
+                    </div>
+
+                    <address class="not-italic leading-6">
+                        <span class="block">Адрес:</span>
+                        <span class="block">344029, Ростовская область,</span>
+                        <span class="block">г.о. город Ростов-на-Дону,</span>
+                        <span class="block">г. Ростов-на-Дону,</span>
+                        <span class="block">ул. Металлургическая, д 102/2,</span>
+                        <span class="block">стр.3, помещ. 2, офис. 412</span>
+                    </address>
+                </div>
+            </div>
+
+            <div>
+                <h3 class="font-label-md text-white uppercase mb-sm">Навигация</h3>
+
+                <div class="space-y-xs text-white/70">
+                    <a class="block hover:text-white transition-colors" href="../index.html">
+                        Главная
+                    </a>
+
+                    <a class="block hover:text-white transition-colors" href="./about.html">
+                        О Компании
+                    </a>
+
+                    <a class="block hover:text-white transition-colors" href="./blog.html">
+                        Блог
+                    </a>
+
+                    <a class="block hover:text-white transition-colors" href="./pages/contacts.html">
+                        Контакты
+                    </a>
+                </div>
+            </div>
+
+            <div>
+                <h3 class="font-label-md text-white uppercase mb-sm">Правовая информация</h3>
+
+                <div class="space-y-xs text-white/70">
+
+                    <a class="block hover:text-white transition-colors" href="./privacy.html">
+                        Политика конфиденциальности
+                    </a>
+
+                    <a class="block hover:text-white transition-colors" href="./user-agreement.html">
+                        Пользовательское соглашение
+                    </a>
+
+                    <a class="block hover:text-white transition-colors" href="./personal-data-consent.html">
+                        Согласие на обработку персональных данных
+                    </a>
+
+                    <button
+                        type="button"
+                        id="openRequisitesModalFooter"
+                        class="block text-left hover:text-white transition-colors"
+                    >
+                        Реквизиты Компании
+                    </button>
+
+                    <a class="block hover:text-white transition-colors" href="https://egrul.nalog.ru/" target="_blank" rel="noopener noreferrer">
+                        ИНН: 6166132620
+                    </a>
+
+                    <a class="block hover:text-white transition-colors"
+                       href="https://mintrans.gov.ru/search?value=%D0%A0%D0%B5%D0%B5%D1%81%D1%82%D1%80+%D0%A2%D0%AD%D0%94&search_type=2&date=%5d"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Реестр ТЭД
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="pt-md border-t border-white/20 text-center">
+            <p class="font-body-md text-body-md text-white/70 mb-xs">
+                Онлайн-заявки на сайте принимаем круглосуточно – отправляйте форму в любое время!
+            </p>
+
+            <p class="font-body-md text-body-md text-white/60 mb-sm">
+                © 2026 г. ООО «Трансполинк». Все права защищены.
+            </p>
+
+            <a href="#top" class="inline-flex items-center justify-center text-white/70 hover:text-white transition-colors font-label-md uppercase tracking-wider">
+                ↑ Вернуться в начало
+            </a>
+        </div>
+
+    </div>
+</footer>
+<script>
+    const serviceFilterButtons = document.querySelectorAll(".service-filter-btn");
+    const serviceCards = document.querySelectorAll(".service-card");
+
+    serviceFilterButtons.forEach((button) => {
+        button.addEventListener("click", () => {
+            const selectedCategory = button.dataset.filter;
+
+            serviceFilterButtons.forEach((item) => {
+                item.classList.remove("active");
+            });
+
+            button.classList.add("active");
+
+            serviceCards.forEach((card) => {
+                const shouldShow =
+                    selectedCategory === "all" ||
+                    card.dataset.category === selectedCategory;
+
+                card.classList.toggle("hidden", !shouldShow);
+            });
+        });
+    });
+</script>
+</body>
+</html>

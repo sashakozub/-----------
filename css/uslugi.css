@@ -1,0 +1,138 @@
+.material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+body {
+    background-color: #fbf8fb;
+    color: #1b1b1e;
+}
+
+img {
+    display: block;
+}
+
+button {
+    cursor: pointer;
+}
+.services-filter-section {
+    margin-bottom: 48px;
+}
+
+.services-filter-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+}
+
+.service-filter-btn {
+    padding: 12px 24px;
+    border: 1px solid #c5c6ce;
+    background-color: #ffffff;
+    color: #1b1b1e;
+    font-weight: 600;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+.service-filter-btn:hover,
+.service-filter-btn.active {
+    background-color: #bb0014;
+    color: #ffffff;
+    border-color: #bb0014;
+}
+
+.steps-section {
+    margin-bottom: 80px;
+}
+
+.steps-title,
+.faq-title {
+    font-size: 32px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 32px;
+}
+
+.steps-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+.step-card {
+    background-color: #ffffff;
+    border: 1px solid #c5c6ce;
+    padding: 24px;
+}
+
+.step-card span {
+    color: #bb0014;
+    font-size: 32px;
+    font-weight: 800;
+}
+
+.step-card h3 {
+    font-size: 22px;
+    font-weight: 700;
+    margin: 12px 0;
+}
+
+.step-card p {
+    color: #44474d;
+}
+
+.faq-section {
+    margin-bottom: 80px;
+}
+
+.faq-item {
+    border: 1px solid #c5c6ce;
+    background-color: #ffffff;
+    margin-bottom: 12px;
+}
+
+.faq-question {
+    width: 100%;
+    padding: 20px;
+    text-align: left;
+    font-weight: 700;
+    text-transform: uppercase;
+    background-color: #ffffff;
+    border: none;
+}
+
+.faq-answer {
+    display: none;
+    padding: 0 20px 20px;
+    color: #44474d;
+}
+
+.faq-item.open .faq-answer {
+    display: block;
+}
+.faq-question {
+    cursor: pointer;
+}
+
+.faq-answer {
+    display: none;
+    padding: 0 20px 20px;
+    color: #44474d;
+}
+
+.faq-item.open .faq-answer {
+    display: block;
+}
+
+@media (max-width: 900px) {
+    .steps-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .steps-grid {
+        grid-template-columns: 1fr;
+    }
+}

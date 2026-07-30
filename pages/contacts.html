@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html class="light" lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты транспортной компании «Трансполинк»</title>
+<link rel="canonical" href="https://transpolink.ru/contacts/">
+
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+>
+
+    <link rel="stylesheet" href="../css/contacts.css">
+
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary-container": "#091b37",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-low": "#f5f3f6",
+                        "surface-container": "#efedf0",
+                        "surface-container-highest": "#e4e2e5",
+                        "background": "#fbf8fb",
+                        "primary": "#000000",
+                        "secondary": "#bb0014",
+                        "secondary-container": "#e0292a",
+                        "on-primary": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "on-surface": "#1b1c1c",
+                        "on-surface-variant": "#44474d",
+                        "outline": "#75777e",
+                        "outline-variant": "#c5c6ce",
+                        "on-primary-container": "#7484a6",
+                        "navy-shadow": "rgba(27, 43, 72, 0.08)"
+                    },
+                    borderRadius: {
+                        DEFAULT: "0px",
+                        lg: "0px",
+                        xl: "0px",
+                        full: "9999px"
+                    },
+                    spacing: {
+                        gutter: "24px",
+                        sm: "12px",
+                        md: "24px",
+                        lg: "48px",
+                        xl: "80px",
+                        xs: "4px",
+                        base: "8px",
+                        "container-max": "1280px"
+                    },
+                    fontFamily: {
+                        "display-lg": ["Montserrat"],
+                        "headline-lg": ["Montserrat"],
+                        "headline-md": ["Montserrat"],
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "label-md": ["Inter"],
+                        "code-sm": ["Inter"]
+                    },
+                    fontSize: {
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "code-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="font-body-md text-on-surface bg-background">
+
+<!-- Top Navigation Bar -->
+<nav id="top" class="bg-surface-container-lowest w-full top-0 sticky z-50 border-b border-outline-variant">
+    <div class="max-w-container-max mx-auto px-gutter py-sm flex justify-between items-center gap-md">
+
+        <!-- Логотип -->
+        <a href="../index.html" class="flex items-center shrink-0">
+            <img
+                src="../images/slogan_logo_registered_17.03.26.png"
+                alt="ТК Трансполинк"
+                class="h-10 w-auto"
+            >
+        </a>
+
+        <!-- Навигация -->
+        <div class="hidden md:flex gap-md items-center whitespace-nowrap">
+
+            <a
+                class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors duration-200"
+                href="../index.html"
+            >
+                Главная
+            </a>
+
+            <a
+                class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors duration-200"
+                href="./uslugi.html"
+            >
+                Услуги
+            </a>
+
+            <a
+                class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors duration-200"
+                href="./about.html"
+            >
+                О компании
+            </a>
+
+            <a
+                class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors duration-200"
+                href="./blog.html"
+            >
+                Блог
+            </a>
+
+            <!-- Активная страница -->
+            <a
+                class="font-label-md text-label-md text-secondary border-b-2 border-secondary font-bold pb-1 hover:text-secondary transition-colors duration-200"
+                href="./contacts.html"
+                aria-current="page"
+            >
+                Контакты
+            </a>
+
+        </div>
+
+        <!-- Телефон и иконки -->
+        <div class="flex items-center gap-md shrink-0">
+
+            <!-- Телефон -->
+            <div class="hidden xl:flex flex-col gap-xs text-[13px] text-on-surface-variant whitespace-nowrap text-right">
+                <a
+                    href="tel:+79034700222"
+                    class="hover:text-secondary transition-colors"
+                >
+                    Телефон: +7 (903) 470-02-22
+                </a>
+            </div>
+
+            <!-- Иконки -->
+            <div class="flex items-center gap-xs shrink-0">
+
+                <!-- Max -->
+                <a
+                    href="tel:+79094057404"
+                    class="h-10 w-10 shrink-0 flex items-center justify-center bg-surface-container border border-outline-variant text-primary hover:bg-secondary hover:text-white hover:border-secondary transition-all"
+                    aria-label="Позвонить по номеру Max"
+                    title="Позвонить: +7 (909) 405-74-04"
+                >
+                    <svg
+                        class="w-5 h-5"
+                        viewBox="0 0 24 24"
+                        fill="currentColor"
+                        aria-hidden="true"
+                    >
+                        <path
+                            fill-rule="evenodd"
+                            clip-rule="evenodd"
+                            d="M12.1 3C7.05 3 3.2 6.72 3.2 11.58c0 2.18.78 4.17 2.08 5.69l-.62 2.63c-.12.5.36.93.84.73l2.65-1.12c1.18.55 2.52.85 3.95.85 5.05 0 8.9-3.72 8.9-8.78C21 6.72 17.15 3 12.1 3Zm.02 4.7c-2.55 0-4.48 1.75-4.48 3.98 0 1.9 1.4 3.42 3.36 3.84l-1.18 1.17c-.34.34-.1.92.38.92h1.82c2.55 0 4.48-1.75 4.48-3.98 0-2.25-1.93-3.93-4.38-3.93Z"
+                        />
+                    </svg>
+                </a>
+
+                <!-- Telegram -->
+                <a
+                    href="https://t.me/transpolinkTG"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="h-10 w-10 shrink-0 flex items-center justify-center bg-surface-container border border-outline-variant text-primary hover:bg-secondary hover:text-white hover:border-secondary transition-all"
+                    aria-label="Написать в Telegram"
+                    title="Telegram: @transpolinkTG"
+                >
+                    <i class="fa-brands fa-telegram text-[18px]"></i>
+                </a>
+
+                <!-- WhatsApp -->
+                <a
+                    href="https://wa.me/79094057404"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="h-10 w-10 shrink-0 flex items-center justify-center bg-surface-container border border-outline-variant text-primary hover:bg-secondary hover:text-white hover:border-secondary transition-all"
+                    aria-label="Написать в WhatsApp"
+                    title="WhatsApp: +7 (909) 405-74-04"
+                >
+                    <i class="fa-brands fa-whatsapp text-[18px]"></i>
+                </a>
+
+            </div>
+        </div>
+
+    </div>
+</nav>
+<main class="max-w-container-max mx-auto px-gutter py-xl">
+
+    <section class="mb-xl">
+    <h1 class="font-display-lg text-display-lg text-primary mb-md">
+        Свяжитесь с нами
+    </h1>
+
+    <p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl">
+        Подскажем по стоимости, срокам и организации перевозки.
+        Рассчитаем доставку под ваш груз и маршрут.
+    </p>
+</section>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+
+        <div class="lg:col-span-7 bg-surface-container-lowest border border-outline-variant p-lg shadow-[0_4px_20px_rgba(27,43,72,0.08)]">
+            <h2 class="font-headline-lg text-headline-lg mb-lg uppercase tracking-tight">
+                Прямой запрос
+            </h2>
+
+            <form class="contact-form space-y-md">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+                    <div class="flex flex-col gap-xs">
+                        <label class="font-label-md text-label-md uppercase text-outline">ФИО</label>
+                        <input class="border-2 border-outline-variant focus:border-primary focus:ring-0 rounded-none bg-surface-container-low p-sm transition-colors" placeholder="АЛЕКСЕЙ ИВАНОВ" type="text">
+                    </div>
+
+                    <div class="flex flex-col gap-xs">
+                        <label class="font-label-md text-label-md uppercase text-outline">Email адрес</label>
+                        <input class="border-2 border-outline-variant focus:border-primary focus:ring-0 rounded-none bg-surface-container-low p-sm transition-colors" placeholder="OFFICE@DOMAIN.RU" type="email">
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+                    <div class="flex flex-col gap-xs">
+                        <label class="font-label-md text-label-md uppercase text-outline">Организация</label>
+                        <input class="border-2 border-outline-variant focus:border-primary focus:ring-0 rounded-none bg-surface-container-low p-sm transition-colors" placeholder="НАЗВАНИЕ КОМПАНИИ" type="text">
+                    </div>
+
+                    <div class="flex flex-col gap-xs">
+                        <label class="font-label-md text-label-md uppercase text-outline">Тип услуги</label>
+                        <select class="border-2 border-outline-variant focus:border-primary focus:ring-0 rounded-none bg-surface-container-low p-sm transition-colors">
+                            <option>Автомобильные перевозки</option>
+                            <option>Таможенное оформление</option>
+                            <option>Складская логистика</option>
+                            <option>Контейнерный транзит</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="flex flex-col gap-xs">
+                    <label class="font-label-md text-label-md uppercase text-outline">Подробное сообщение</label>
+                    <textarea class="border-2 border-outline-variant focus:border-primary focus:ring-0 rounded-none bg-surface-container-low p-sm transition-colors" placeholder="ОПИШИТЕ ВАШ ГРУЗ И ТРЕБОВАНИЯ..." rows="6"></textarea>
+                </div>
+
+                <button class="w-full bg-secondary text-white font-label-md text-label-md py-md uppercase tracking-widest hover:brightness-110 transition-all active:scale-[0.98]" type="submit">
+                    Отправить запрос
+                </button>
+            </form>
+        </div>
+
+        <div class="lg:col-span-5 flex flex-col gap-gutter">
+
+            <!-- Контактные данные -->
+            <div class="bg-surface-container-lowest border border-outline-variant p-md">
+                <h3 class="font-headline-md text-headline-md text-primary mb-base uppercase">
+                    Ростов-на-Дону
+                </h3>
+
+                <div class="space-y-base font-body-md text-on-surface-variant">
+
+                    <a
+                        href="https://yandex.ru/maps/?text=344029%2C%20Ростовская%20область%2C%20Ростов-на-Дону%2C%20ул.%20Металлургическая%2C%20д.%20102%2F2%2C%20стр.%203%2C%20помещ.%202%2C%20офис%20412"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="flex items-start gap-sm hover:text-secondary transition-colors"
+                    >
+                        <span class="material-symbols-outlined text-secondary shrink-0">location_on</span>
+                        <span>
+                            344029, Ростовская область,<br>
+                            г.о. город Ростов-на-Дону,<br>
+                            г. Ростов-на-Дону,<br>
+                            ул. Металлургическая, д. 102/2,<br>
+                            стр. 3, помещ. 2, офис 412
+                        </span>
+                    </a>
+
+                    <a
+                        href="tel:+79094057404"
+                        class="flex items-center gap-sm hover:text-secondary transition-colors"
+                    >
+                        <span class="material-symbols-outlined text-secondary">call</span>
+                        <span>+7 (903) 470-02-22</span>
+                    </a>
+
+                    <a
+                        href="mailto:logist@transpolink.ru"
+                        class="flex items-center gap-sm hover:text-secondary transition-colors"
+                    >
+                        <span class="material-symbols-outlined text-secondary">mail</span>
+                        <span>logist@transpolink.ru</span>
+                    </a>
+
+                </div>
+            </div>
+
+            <!-- Социальные сети -->
+            <div class="bg-primary-container text-white p-md flex flex-col gap-sm">
+                <h4 class="font-label-md text-label-md uppercase tracking-widest text-white/70">
+                    Цифровая инфраструктура
+                </h4>
+
+                <div class="flex flex-wrap gap-x-md gap-y-sm">
+                    <a
+                        class="hover:text-secondary-container transition-colors"
+                        href="https://t.me/transpolinkTG"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Telegram
+                    </a>
+
+                    <a
+                        class="hover:text-secondary-container transition-colors"
+                        href="https://wa.me/79094057404"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        WhatsApp
+                    </a>
+
+                    <a
+                        class="hover:text-secondary-container transition-colors"
+                        href="tel:+79094057404"
+                        title="Позвонить: +7 (909) 405-74-04"
+                    >
+                        Max
+                    </a>
+
+                    <a
+                        class="hover:text-secondary-container transition-colors"
+                        href="https://www.avito.ru/brands/ed26615b8daa396755a4974a40a65030"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Авито
+                    </a>
+
+                    <a
+                        class="hover:text-secondary-container transition-colors"
+                        href="https://vk.com/transpolink"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        VK
+                    </a>
+                </div>
+            </div>
+
+            <!-- Режим работы -->
+            <div class="bg-surface-container-lowest border border-outline-variant p-md">
+                <h3 class="font-headline-md text-headline-md text-primary mb-base">
+                    Режим работы
+                </h3>
+
+                <div class="space-y-base font-body-md text-on-surface-variant">
+                    <p class="flex items-start gap-sm">
+                        <span class="material-symbols-outlined text-secondary shrink-0">schedule</span>
+                        <span>Пн-Пт: с 8:30 до 17:30</span>
+                    </p>
+
+                    <p class="flex items-start gap-sm">
+                        <span class="material-symbols-outlined text-secondary shrink-0">event_busy</span>
+                        <span>Сб-Вс: отдыхаем и готовимся к новым рейсам</span>
+                    </p>
+
+                    <p class="flex items-start gap-sm">
+                        <span class="material-symbols-outlined text-secondary shrink-0">support_agent</span>
+                        <span>Онлайн-заявки принимаем круглосуточно</span>
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</main>
+
+<!-- Footer -->
+<footer class="bg-primary">
+    <div class="max-w-container-max mx-auto px-gutter py-lg">
+
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-lg mb-lg">
+
+            <!-- О компании -->
+            <div>
+                <a href="../index.html" class="inline-flex items-center mb-sm">
+                    <span class="font-display-lg text-headline-md text-white uppercase tracking-tight">
+                        Трансполинк
+                    </span>
+                </a>
+
+                <p class="text-white/70 leading-6">
+                    Перевозка грузов по России.
+                </p>
+            </div>
+
+            <!-- Контакты -->
+            <div>
+                <h3 class="font-label-md text-white uppercase mb-sm">Контакты</h3>
+
+                <div class="space-y-xs text-white/70">
+                    <a class="block hover:text-white transition-colors" href="tel:+79094057404">
+                        Телефон: +7 (909) 405-74-04
+                    </a>
+
+                    <a class="block hover:text-white transition-colors" href="mailto:logist@transpolink.ru">
+                        Email: logist@transpolink.ru
+                    </a>
+
+                    <div>
+                        <p>Пн-Пт: с 8:30 до 17:30</p>
+                        <p>Сб-Вс: отдыхаем и готовимся к новым рейсам</p>
+                    </div>
+
+                    <address class="not-italic leading-6">
+                        <span class="block">Адрес:</span>
+                        <span class="block">344029, Ростовская область,</span>
+                        <span class="block">г.о. город Ростов-на-Дону,</span>
+                        <span class="block">г. Ростов-на-Дону,</span>
+                        <span class="block">ул. Металлургическая, д. 102/2,</span>
+                        <span class="block">стр. 3, помещ. 2, офис 412</span>
+                    </address>
+                </div>
+            </div>
+
+            <!-- Навигация -->
+            <div>
+                <h3 class="font-label-md text-white uppercase mb-sm">Навигация</h3>
+
+                <div class="space-y-xs text-white/70">
+                    <a class="block hover:text-white transition-colors" href="../index.html">
+                        Главная
+                    </a>
+
+                    <a class="block hover:text-white transition-colors" href="./uslugi.html">
+                        Услуги
+                    </a>
+
+                    <a class="block hover:text-white transition-colors" href="./about.html">
+                        О компании
+                    </a>
+
+                    <a class="block hover:text-white transition-colors" href="./blog.html">
+                        Блог
+                    </a>
+
+                    <a class="block hover:text-white transition-colors" href="./contacts.html">
+                        Контакты
+                    </a>
+                </div>
+            </div>
+
+            <!-- Правовая информация -->
+            <div>
+                <h3 class="font-label-md text-white uppercase mb-sm">Правовая информация</h3>
+
+                <div class="space-y-xs text-white/70">
+                    <a class="block hover:text-white transition-colors" href="./privacy.html">
+                        Политика конфиденциальности
+                    </a>
+
+                    <a class="block hover:text-white transition-colors" href="./user-agreement.html">
+                        Пользовательское соглашение
+                    </a>
+
+                    <a class="block hover:text-white transition-colors" href="./personal-data-consent.html">
+                        Согласие на обработку персональных данных
+                    </a>
+
+                    <button
+                        type="button"
+                        id="openRequisitesModalFooter"
+                        class="block text-left hover:text-white transition-colors"
+                    >
+                        Реквизиты компании
+                    </button>
+
+                    <a
+                        class="block hover:text-white transition-colors"
+                        href="https://egrul.nalog.ru/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        ИНН: 6166132620
+                    </a>
+
+                    <a
+                        class="block hover:text-white transition-colors"
+                        href="https://mintrans.gov.ru/search?value=%D0%A0%D0%B5%D0%B5%D1%81%D1%82%D1%80+%D0%A2%D0%AD%D0%94&search_type=2&date=%5d"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Реестр ТЭД
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="pt-md border-t border-white/20 text-center">
+            <p class="font-body-md text-body-md text-white/70 mb-xs">
+                Онлайн-заявки на сайте принимаем круглосуточно - отправляйте форму в любое время!
+            </p>
+
+            <p class="font-body-md text-body-md text-white/60 mb-sm">
+                © 2026 г. ООО «Трансполинк». Все права защищены.
+            </p>
+
+            <a
+                href="#top"
+                class="inline-flex items-center justify-center text-white/70 hover:text-white transition-colors font-label-md uppercase tracking-wider"
+            >
+                ↑ Вернуться в начало
+            </a>
+        </div>
+
+    </div>
+</footer>
+
+<script src="../js/contacts.js"></script>
+</body>
+</html>
